@@ -6,6 +6,20 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
+      <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Claude projects are now in beta on Team and Enterprise plans</title>
+      <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Introducing Search for Agents</title>
       <link>https://blog.cloudflare.com/search-for-agents/</link>
       <guid isPermaLink="true">https://blog.cloudflare.com/search-for-agents/</guid>
@@ -1504,22 +1518,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/engineering/writing-tools-for-agents</guid>
       <pubDate>Thu, 11 Sep 2025 00:00:00 GMT</pubDate>
       <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>How We Think about Permissions</title>
-      <link>https://ampcode.com/notes/permissions</link>
-      <guid isPermaLink="true">https://ampcode.com/notes/permissions</guid>
-      <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
-      <description>Agents work best when they can get feedback about the changes they are making.</description>
-      <category>Amp Notes</category>
-    </item>
-    <item>
-      <title>Compressing Context</title>
-      <link>https://factory.com/news/compressing-context</link>
-      <guid isPermaLink="true">https://factory.com/news/compressing-context</guid>
-      <pubDate>Mon, 21 Jul 2025 00:00:00 GMT</pubDate>
-      <description>LLMs attend only to the tokens in their current prompt. Because every model enforces a finite context window, extended conversations and multi-step workflows eventually exceed that limit. Our strategy for retaining, selecting, and compressing prior turns is a major lever on inference quality, latency, and cost.</description>
-      <category>Factory Droid Research</category>
     </item>
   </channel>
 </rss>
