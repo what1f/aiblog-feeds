@@ -6,6 +6,24 @@
     <description>Articles from the Claude blog.</description>
     <language>en</language>
     <item>
+      <title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
+      <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>New ways to build with Claude on AWS</title>
+      <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Run Claude on premises via AWS AI Factories</title>
+      <link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
       <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>

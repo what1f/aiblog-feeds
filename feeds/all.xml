@@ -6,6 +6,27 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
+      <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>New ways to build with Claude on AWS</title>
+      <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Run Claude on premises via AWS AI Factories</title>
+      <link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
       <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
@@ -1494,29 +1515,6 @@
       <link>https://www.anthropic.com/research/a-postmortem-of-three-recent-issues</link>
       <guid isPermaLink="true">https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues</guid>
       <pubDate>Wed, 17 Sep 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Developer notes on the Realtime API</title>
-      <link>https://developers.openai.com/blog/realtime-api</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/realtime-api</guid>
-      <pubDate>Fri, 12 Sep 2025 00:00:00 GMT</pubDate>
-      <description>Details worth noticing in recent realtime speech-to-speech updates</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Hello, world!</title>
-      <link>https://developers.openai.com/blog/intro</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/intro</guid>
-      <pubDate>Thu, 11 Sep 2025 00:00:00 GMT</pubDate>
-      <description>Introducing our developer blog</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Writing effective tools for agents — with agents</title>
-      <link>https://www.anthropic.com/research/writing-tools-for-agents</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/writing-tools-for-agents</guid>
-      <pubDate>Thu, 11 Sep 2025 00:00:00 GMT</pubDate>
       <category>Anthropic Engineering</category>
     </item>
   </channel>
