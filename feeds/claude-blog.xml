@@ -6,6 +6,12 @@
     <description>Articles from the Claude blog.</description>
     <language>en</language>
     <item>
+      <title>Understanding the business value of Claude Code</title>
+      <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
       <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>

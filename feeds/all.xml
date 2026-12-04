@@ -6,6 +6,21 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Understanding the business value of Claude Code</title>
+      <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>How to audit and migrate your systems to post-quantum cryptography with Factory</title>
+      <link>https://factory.com/news/migrate-post-quantum</link>
+      <guid isPermaLink="true">https://factory.com/news/migrate-post-quantum</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>An open source skill makes an agent find the cryptography that you must replace, rank each use by urgency and open pull requests with the fixes.</description>
+      <category>Factory Droid Research</category>
+    </item>
+    <item>
       <title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
       <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
@@ -1143,6 +1158,14 @@
       <category>claude.dev</category>
     </item>
     <item>
+      <title>Factory Router</title>
+      <link>https://factory.com/news/factory-router</link>
+      <guid isPermaLink="true">https://factory.com/news/factory-router</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <description>Frontier performance at lower cost, custom done for you. In private research preview today.</description>
+      <category>Factory Droid Research</category>
+    </item>
+    <item>
       <title>How we contain Claude across products</title>
       <link>https://www.anthropic.com/research/how-we-contain-claude</link>
       <guid isPermaLink="true">https://www.anthropic.com/engineering/how-we-contain-claude</guid>
@@ -1494,28 +1517,6 @@
       <pubDate>Fri, 10 Oct 2025 00:00:00 GMT</pubDate>
       <description>Learn how Codex helped us build experiences, demos, products, and more</description>
       <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Effective context engineering for AI agents</title>
-      <link>https://www.anthropic.com/research/effective-context-engineering-for-ai-agents</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents</guid>
-      <pubDate>Mon, 29 Sep 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Why we built the Responses API</title>
-      <link>https://developers.openai.com/blog/responses-api</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/responses-api</guid>
-      <pubDate>Mon, 22 Sep 2025 00:00:00 GMT</pubDate>
-      <description>How the Responses API unlocks persistent reasoning, hosted tools, and multimodal workflows for GPT-5.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>A postmortem of three recent issues</title>
-      <link>https://www.anthropic.com/research/a-postmortem-of-three-recent-issues</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues</guid>
-      <pubDate>Wed, 17 Sep 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
     </item>
   </channel>
 </rss>

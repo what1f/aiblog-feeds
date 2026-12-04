@@ -176,6 +176,11 @@
   ],
   "claude-blog": [
     {
+      "title": "Understanding the business value of Claude Code",
+      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
       "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
       "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
       "publishedAt": "2026-12-02T00:00:00.000Z"
@@ -1165,6 +1170,12 @@
   ],
   "factory-droid": [
     {
+      "title": "How to audit and migrate your systems to post-quantum cryptography with Factory",
+      "url": "https://factory.com/news/migrate-post-quantum",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "description": "An open source skill makes an agent find the cryptography that you must replace, rank each use by urgency and open pull requests with the fixes."
+    },
+    {
       "title": "Droid 1.0: Building a Frontier Harness",
       "url": "https://factory.com/news/frontier-harness",
       "publishedAt": "2026-10-29T00:00:00.000Z",
@@ -1186,6 +1197,12 @@
       "title": "Droid Shield 2.0: learned secret detection",
       "url": "https://factory.com/news/droid-shield-2-0",
       "publishedAt": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "title": "Factory Router",
+      "url": "https://factory.com/news/factory-router",
+      "publishedAt": "2026-06-01T00:00:00.000Z",
+      "description": "Frontier performance at lower cost, custom done for you. In private research preview today."
     },
     {
       "title": "Deferred Context Engine",
