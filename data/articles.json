@@ -176,6 +176,16 @@
   ],
   "claude-blog": [
     {
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "publishedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "publishedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
       "title": "How Anthropic's engineers turn ideas into AI agents",
       "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
       "publishedAt": "2026-12-07T00:00:00.000Z"
@@ -512,6 +522,12 @@
     }
   ],
   "claude-dev": [
+    {
+      "title": "Unhobbling agent harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "description": "Common anti-patterns to avoid."
+    },
     {
       "title": "A practical guide to shipping with Claude Code",
       "url": "https://claude.dev/blog/the-work-after-you-open-a-pr/",
@@ -1174,6 +1190,11 @@
     }
   ],
   "factory-droid": [
+    {
+      "title": "Building the Factory Enterprise Intelligence Index",
+      "url": "https://factory.com/news/factory-enterprise-intelligence-index",
+      "publishedAt": "2026-12-08T00:00:00.000Z"
+    },
     {
       "title": "How to audit and migrate your systems to post-quantum cryptography with Factory",
       "url": "https://factory.com/news/migrate-post-quantum",

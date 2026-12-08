@@ -6,6 +6,35 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Bringing QuickBooks Financial Platform into Claude</title>
+      <link>https://claude.com/resources/articles/intuit-quickbooks-in-claude</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/intuit-quickbooks-in-claude</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Workload Authorization Grant: an open standard for secure agent access</title>
+      <link>https://claude.com/resources/articles/workload-authorization-grant</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/workload-authorization-grant</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Unhobbling agent harnesses</title>
+      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Common anti-patterns to avoid.</description>
+      <category>claude.dev</category>
+    </item>
+    <item>
+      <title>Building the Factory Enterprise Intelligence Index</title>
+      <link>https://factory.com/news/factory-enterprise-intelligence-index</link>
+      <guid isPermaLink="true">https://factory.com/news/factory-enterprise-intelligence-index</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Factory Droid Research</category>
+    </item>
+    <item>
       <title>How Anthropic&apos;s engineers turn ideas into AI agents</title>
       <link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</guid>
@@ -1487,35 +1516,6 @@
       <pubDate>Thu, 20 Nov 2025 00:00:00 GMT</pubDate>
       <description>How we detected and disrupted a highly automated cyber operation that attempted to turn our AI software development platform into a node within a worldwide mesh of off‑label LLM usage.</description>
       <category>Factory Droid Research</category>
-    </item>
-    <item>
-      <title>Code execution with MCP: Building more efficient agents</title>
-      <link>https://www.anthropic.com/research/code-execution-with-mcp</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/code-execution-with-mcp</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Using Codex for education at Dagster Labs</title>
-      <link>https://developers.openai.com/blog/codex-for-documentation-dagster</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/codex-for-documentation-dagster</guid>
-      <pubDate>Mon, 27 Oct 2025 00:00:00 GMT</pubDate>
-      <description>Learn how Dagster uses Codex in their open-source projects to accelerate documentation, translate content across mediums, and even measure how complete their docs are.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Beyond permission prompts: making Claude Code more secure and autonomous</title>
-      <link>https://www.anthropic.com/research/claude-code-sandboxing</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/claude-code-sandboxing</guid>
-      <pubDate>Mon, 20 Oct 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Equipping agents for the real world with Agent Skills</title>
-      <link>https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills</guid>
-      <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
     </item>
   </channel>
 </rss>
