@@ -6,6 +6,13 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>How Anthropic&apos;s engineers turn ideas into AI agents</title>
+      <link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Understanding the business value of Claude Code</title>
       <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
@@ -1509,14 +1516,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills</guid>
       <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
       <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>How Codex ran OpenAI DevDay 2025</title>
-      <link>https://developers.openai.com/blog/codex-at-devday</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/codex-at-devday</guid>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 GMT</pubDate>
-      <description>Learn how Codex helped us build experiences, demos, products, and more</description>
-      <category>OpenAI Developer Blog</category>
     </item>
   </channel>
 </rss>

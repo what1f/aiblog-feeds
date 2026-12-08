@@ -176,6 +176,11 @@
   ],
   "claude-blog": [
     {
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "publishedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
       "title": "Understanding the business value of Claude Code",
       "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
       "publishedAt": "2026-12-03T00:00:00.000Z"
