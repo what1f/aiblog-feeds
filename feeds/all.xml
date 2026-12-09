@@ -6,6 +6,13 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Claude Tag is now generally available in Slack</title>
+      <link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-tag-generally-available-in-slack</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Bringing QuickBooks Financial Platform into Claude</title>
       <link>https://claude.com/resources/articles/intuit-quickbooks-in-claude</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/intuit-quickbooks-in-claude</guid>
@@ -18,6 +25,14 @@
       <guid isPermaLink="true">https://claude.com/resources/articles/workload-authorization-grant</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Our PRs doubled every 45 days. Here&apos;s how code review kept up.</title>
+      <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
+      <category>claude.dev</category>
     </item>
     <item>
       <title>Unhobbling agent harnesses</title>
@@ -1501,21 +1516,6 @@
       <pubDate>Mon, 24 Nov 2025 00:00:00 GMT</pubDate>
       <description>How to build capabilities that make conversations better.</description>
       <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Introducing advanced tool use on the Claude Developer Platform</title>
-      <link>https://www.anthropic.com/research/advanced-tool-use</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/advanced-tool-use</guid>
-      <pubDate>Mon, 24 Nov 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>The Droid Wars: Breaking up an AI‑orchestrated cyber fraud campaign</title>
-      <link>https://factory.com/news/droid-neutralizing-fraud</link>
-      <guid isPermaLink="true">https://factory.com/news/droid-neutralizing-fraud</guid>
-      <pubDate>Thu, 20 Nov 2025 00:00:00 GMT</pubDate>
-      <description>How we detected and disrupted a highly automated cyber operation that attempted to turn our AI software development platform into a node within a worldwide mesh of off‑label LLM usage.</description>
-      <category>Factory Droid Research</category>
     </item>
   </channel>
 </rss>

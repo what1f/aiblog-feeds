@@ -6,6 +6,13 @@
     <description>Technical writing for people building with Claude.</description>
     <language>en</language>
     <item>
+      <title>Our PRs doubled every 45 days. Here&apos;s how code review kept up.</title>
+      <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
+    </item>
+    <item>
       <title>Unhobbling agent harnesses</title>
       <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
       <guid isPermaLink="true">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
