@@ -6,6 +6,13 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Work has a new rhythm with Claude Duet</title>
+      <link>https://claude.com/resources/articles/claude-duet-waitlist-lifted</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-duet-waitlist-lifted</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
       <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
       <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
@@ -1506,14 +1513,6 @@
       <pubDate>Mon, 22 Dec 2025 00:00:00 GMT</pubDate>
       <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
       <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>A Codebase by an Agent for an Agent</title>
-      <link>https://ampcode.com/notes/by-an-agent-for-an-agent</link>
-      <guid isPermaLink="true">https://ampcode.com/notes/by-an-agent-for-an-agent</guid>
-      <pubDate>Thu, 18 Dec 2025 00:00:00 GMT</pubDate>
-      <description>What happens when you let an agent build a codebase for itself?</description>
-      <category>Amp Notes</category>
     </item>
   </channel>
 </rss>

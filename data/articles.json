@@ -176,6 +176,11 @@
   ],
   "claude-blog": [
     {
+      "title": "Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
       "title": "Keep agents working while they wait for tools",
       "url": "https://claude.com/resources/articles/async-tools",
       "publishedAt": "2026-12-09T00:00:00.000Z"

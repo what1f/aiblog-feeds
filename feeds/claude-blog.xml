@@ -6,6 +6,12 @@
     <description>Articles from the Claude blog.</description>
     <language>en</language>
     <item>
+      <title>Work has a new rhythm with Claude Duet</title>
+      <link>https://claude.com/resources/articles/claude-duet-waitlist-lifted</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-duet-waitlist-lifted</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Keep agents working while they wait for tools</title>
       <link>https://claude.com/resources/articles/async-tools</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/async-tools</guid>
