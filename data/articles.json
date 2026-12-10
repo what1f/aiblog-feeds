@@ -176,6 +176,21 @@
   ],
   "claude-blog": [
     {
+      "title": "Keep agents working while they wait for tools",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "publishedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "title": "Find and build on artifacts your coworkers share",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "publishedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "publishedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
       "title": "Claude Tag is now generally available in Slack",
       "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
       "publishedAt": "2026-12-08T00:00:00.000Z"
@@ -975,6 +990,12 @@
     }
   ],
   "cloudflare-agents": [
+    {
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "publishedAt": "2026-12-09T20:27:24.000Z",
+      "description": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale."
+    },
     {
       "title": "Introducing Search for Agents",
       "url": "https://blog.cloudflare.com/search-for-agents/",

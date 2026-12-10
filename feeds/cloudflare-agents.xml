@@ -6,6 +6,13 @@
     <description>Articles tagged Agents from the official Cloudflare Blog RSS feed.</description>
     <language>en</language>
     <item>
+      <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
+      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
+      <description>Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.</description>
+    </item>
+    <item>
       <title>Introducing Search for Agents</title>
       <link>https://blog.cloudflare.com/search-for-agents/</link>
       <guid isPermaLink="true">https://blog.cloudflare.com/search-for-agents/</guid>

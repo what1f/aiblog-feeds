@@ -6,6 +6,35 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
+      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
+      <description>Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.</description>
+      <category>Cloudflare Agents</category>
+    </item>
+    <item>
+      <title>Keep agents working while they wait for tools</title>
+      <link>https://claude.com/resources/articles/async-tools</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/async-tools</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Find and build on artifacts your coworkers share</title>
+      <link>https://claude.com/resources/articles/explore-artifacts</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/explore-artifacts</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)</title>
+      <link>https://claude.com/resources/articles/microsoft-purview-sensitivity-labels</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/microsoft-purview-sensitivity-labels</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Claude Tag is now generally available in Slack</title>
       <link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-tag-generally-available-in-slack</guid>
@@ -1485,37 +1514,6 @@
       <pubDate>Thu, 18 Dec 2025 00:00:00 GMT</pubDate>
       <description>What happens when you let an agent build a codebase for itself?</description>
       <category>Amp Notes</category>
-    </item>
-    <item>
-      <title>Evaluating Context Compression for AI Agents</title>
-      <link>https://factory.com/news/evaluating-compression</link>
-      <guid isPermaLink="true">https://factory.com/news/evaluating-compression</guid>
-      <pubDate>Tue, 16 Dec 2025 00:00:00 GMT</pubDate>
-      <description>We built an evaluation framework to measure how much context different compression strategies preserve. After testing three approaches on real-world, long-running agent sessions spanning debugging, code review, and feature implementation, we found that structured summarization retains more useful information than alternatives from OpenAI and Anthropic.</description>
-      <category>Factory Droid Research</category>
-    </item>
-    <item>
-      <title>200k Tokens Is Plenty</title>
-      <link>https://ampcode.com/notes/200k-tokens-is-plenty</link>
-      <guid isPermaLink="true">https://ampcode.com/notes/200k-tokens-is-plenty</guid>
-      <pubDate>Wed, 10 Dec 2025 00:00:00 GMT</pubDate>
-      <description>Short threads are cheaper, better, and easier to reason about.</description>
-      <category>Amp Notes</category>
-    </item>
-    <item>
-      <title>Effective harnesses for long-running agents</title>
-      <link>https://www.anthropic.com/research/effective-harnesses-for-long-running-agents</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents</guid>
-      <pubDate>Wed, 26 Nov 2025 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>What makes a great ChatGPT app</title>
-      <link>https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</guid>
-      <pubDate>Mon, 24 Nov 2025 00:00:00 GMT</pubDate>
-      <description>How to build capabilities that make conversations better.</description>
-      <category>OpenAI Developer Blog</category>
     </item>
   </channel>
 </rss>
