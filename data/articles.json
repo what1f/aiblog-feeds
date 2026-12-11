@@ -1136,6 +1136,12 @@
   ],
   "amp-notes": [
     {
+      "title": "Amp at Honeycomb",
+      "url": "https://ampcode.com/notes/amp-at-honeycomb",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "description": "Since moving its agents to the cloud, Honeycomb ships faster and its engineers work on changes together. Now it’s reconsidering practices built for the world before agents, like human review and local development."
+    },
+    {
       "title": "Orbs, Explained",
       "url": "https://ampcode.com/notes/orbs-explained",
       "publishedAt": "2026-08-25T00:00:00.000Z",

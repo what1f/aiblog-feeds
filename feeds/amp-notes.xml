@@ -6,6 +6,13 @@
     <description>Technical notes from the Amp team on building and using agents.</description>
     <language>en</language>
     <item>
+      <title>Amp at Honeycomb</title>
+      <link>https://ampcode.com/notes/amp-at-honeycomb</link>
+      <guid isPermaLink="true">https://ampcode.com/notes/amp-at-honeycomb</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Since moving its agents to the cloud, Honeycomb ships faster and its engineers work on changes together. Now it’s reconsidering practices built for the world before agents, like human review and local development.</description>
+    </item>
+    <item>
       <title>Orbs, Explained</title>
       <link>https://ampcode.com/notes/orbs-explained</link>
       <guid isPermaLink="true">https://ampcode.com/notes/orbs-explained</guid>

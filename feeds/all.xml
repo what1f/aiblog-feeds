@@ -6,6 +6,14 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Amp at Honeycomb</title>
+      <link>https://ampcode.com/notes/amp-at-honeycomb</link>
+      <guid isPermaLink="true">https://ampcode.com/notes/amp-at-honeycomb</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Since moving its agents to the cloud, Honeycomb ships faster and its engineers work on changes together. Now it’s reconsidering practices built for the world before agents, like human review and local development.</description>
+      <category>Amp Notes</category>
+    </item>
+    <item>
       <title>Work has a new rhythm with Claude Duet</title>
       <link>https://claude.com/resources/articles/claude-duet-waitlist-lifted</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-duet-waitlist-lifted</guid>
@@ -1504,14 +1512,6 @@
       <guid isPermaLink="true">https://developers.openai.com/blog/openai-for-developers-2025</guid>
       <pubDate>Tue, 30 Dec 2025 00:00:00 GMT</pubDate>
       <description>A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Updates for developers building with voice</title>
-      <link>https://developers.openai.com/blog/updates-audio-models</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/updates-audio-models</guid>
-      <pubDate>Mon, 22 Dec 2025 00:00:00 GMT</pubDate>
-      <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
       <category>OpenAI Developer Blog</category>
     </item>
   </channel>
