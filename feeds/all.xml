@@ -6,6 +6,21 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Giving defenders the advantage in the AI transition</title>
+      <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Evaluating and tuning GPT-Live conversations with Audio Understanding</title>
+      <link>https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding</link>
+      <guid isPermaLink="true">https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.</description>
+      <category>OpenAI Developer Blog</category>
+    </item>
+    <item>
       <title>Amp at Honeycomb</title>
       <link>https://ampcode.com/notes/amp-at-honeycomb</link>
       <guid isPermaLink="true">https://ampcode.com/notes/amp-at-honeycomb</guid>
@@ -1497,22 +1512,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents</guid>
       <pubDate>Fri, 09 Jan 2026 00:00:00 GMT</pubDate>
       <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Let Me Droid That For You: What 780K Agent Searches Reveal</title>
-      <link>https://factory.com/news/what-droid-searches</link>
-      <guid isPermaLink="true">https://factory.com/news/what-droid-searches</guid>
-      <pubDate>Wed, 07 Jan 2026 00:00:00 GMT</pubDate>
-      <description>Droid analyzed 780,000 of its own web searches. It wrote the queries, built the pipeline, and generated the visualizations.</description>
-      <category>Factory Droid Research</category>
-    </item>
-    <item>
-      <title>OpenAI for Developers in 2025</title>
-      <link>https://developers.openai.com/blog/openai-for-developers-2025</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/openai-for-developers-2025</guid>
-      <pubDate>Tue, 30 Dec 2025 00:00:00 GMT</pubDate>
-      <description>A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.</description>
-      <category>OpenAI Developer Blog</category>
     </item>
   </channel>
 </rss>

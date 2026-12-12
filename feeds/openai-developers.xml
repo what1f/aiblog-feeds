@@ -6,6 +6,13 @@
     <description>Developer articles from OpenAI.</description>
     <language>en</language>
     <item>
+      <title>Evaluating and tuning GPT-Live conversations with Audio Understanding</title>
+      <link>https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding</link>
+      <guid isPermaLink="true">https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.</description>
+    </item>
+    <item>
       <title>Production monitoring with Codex</title>
       <link>https://developers.openai.com/blog/production-monitoring-with-codex</link>
       <guid isPermaLink="true">https://developers.openai.com/blog/production-monitoring-with-codex</guid>

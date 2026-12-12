@@ -176,6 +176,11 @@
   ],
   "claude-blog": [
     {
+      "title": "Giving defenders the advantage in the AI transition",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "publishedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
       "title": "Work has a new rhythm with Claude Duet",
       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "publishedAt": "2026-12-10T00:00:00.000Z"
@@ -687,6 +692,12 @@
     }
   ],
   "openai-developers": [
+    {
+      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
+      "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+      "description": "How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.",
+      "publishedAt": "2026-12-11T00:00:00.000Z"
+    },
     {
       "title": "Production monitoring with Codex",
       "url": "https://developers.openai.com/blog/production-monitoring-with-codex",
