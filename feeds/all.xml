@@ -6,6 +6,42 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Introducing a model router for Claude Enterprise</title>
+      <link>https://claude.com/resources/articles/auto-model-router</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/auto-model-router</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Don&apos;t let infrastructure slow down your agent build</title>
+      <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Introducing the reseller program for the Claude Partner Network</title>
+      <link>https://claude.com/resources/articles/introducing-reseller-program</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/introducing-reseller-program</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Make your own phone widgets with Claude</title>
+      <link>https://claude.com/resources/articles/make-widgets</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/make-widgets</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Building a photorealistic browser game with GPT-6.3 Astra</title>
+      <link>https://developers.openai.com/blog/building-afterlight-with-astra</link>
+      <guid isPermaLink="true">https://developers.openai.com/blog/building-afterlight-with-astra</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.</description>
+      <category>OpenAI Developer Blog</category>
+    </item>
+    <item>
       <title>Giving defenders the advantage in the AI transition</title>
       <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</guid>
@@ -1474,44 +1510,6 @@
       <pubDate>Fri, 23 Jan 2026 00:00:00 GMT</pubDate>
       <description>How we built a closed-loop system for recursive self-improvement—where the agent detects its own failures and implements fixes automatically.</description>
       <category>Factory Droid Research</category>
-    </item>
-    <item>
-      <title>Testing Agent Skills Systematically with Evals</title>
-      <link>https://developers.openai.com/blog/eval-skills</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/eval-skills</guid>
-      <pubDate>Thu, 22 Jan 2026 00:00:00 GMT</pubDate>
-      <description>A practical guide to turning agent skills into something you can test, score, and improve over time.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Designing AI-resistant technical evaluations</title>
-      <link>https://www.anthropic.com/research/AI-resistant-technical-evaluations</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/AI-resistant-technical-evaluations</guid>
-      <pubDate>Wed, 21 Jan 2026 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>How to Pair With an Agent</title>
-      <link>https://ampcode.com/notes/how-to-pair-with-an-agent</link>
-      <guid isPermaLink="true">https://ampcode.com/notes/how-to-pair-with-an-agent</guid>
-      <pubDate>Wed, 14 Jan 2026 00:00:00 GMT</pubDate>
-      <description>Trust isn&apos;t a feeling. It&apos;s a passing test suite.</description>
-      <category>Amp Notes</category>
-    </item>
-    <item>
-      <title>Supercharging Codex with JetBrains MCP at Skyscanner</title>
-      <link>https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp</guid>
-      <pubDate>Sun, 11 Jan 2026 00:00:00 GMT</pubDate>
-      <description>How Skyscanner integrated Codex CLI with JetBrains IDEs to speed up debugging, testing, and development workflows.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Demystifying evals for AI agents</title>
-      <link>https://www.anthropic.com/research/demystifying-evals-for-ai-agents</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents</guid>
-      <pubDate>Fri, 09 Jan 2026 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
     </item>
   </channel>
 </rss>

@@ -176,6 +176,26 @@
   ],
   "claude-blog": [
     {
+      "title": "Introducing a model router for Claude Enterprise",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "title": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
       "title": "Giving defenders the advantage in the AI transition",
       "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
       "publishedAt": "2026-12-11T00:00:00.000Z"
@@ -692,6 +712,12 @@
     }
   ],
   "openai-developers": [
+    {
+      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "description": "How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.",
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
     {
       "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
       "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
