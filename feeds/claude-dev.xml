@@ -6,6 +6,13 @@
     <description>Technical writing for people building with Claude.</description>
     <language>en</language>
     <item>
+      <title>Rethinking Claude Code best practices</title>
+      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.</description>
+    </item>
+    <item>
       <title>Our PRs doubled every 45 days. Here&apos;s how code review kept up.</title>
       <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
       <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>

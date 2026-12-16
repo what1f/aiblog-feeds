@@ -176,6 +176,21 @@
   ],
   "claude-blog": [
     {
+      "title": "Advancing Claude for Microsoft 365",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "How the Claude Code team uses Artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
       "title": "Making Claude Science easier to use and share",
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
       "publishedAt": "2026-12-15T00:00:00.000Z"
@@ -582,6 +597,12 @@
     }
   ],
   "claude-dev": [
+    {
+      "title": "Rethinking Claude Code best practices",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "description": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks."
+    },
     {
       "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
       "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",

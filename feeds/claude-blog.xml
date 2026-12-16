@@ -6,6 +6,24 @@
     <description>Articles from the Claude blog.</description>
     <language>en</language>
     <item>
+      <title>Advancing Claude for Microsoft 365</title>
+      <link>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Let users sign up and connect to your plugin with their Claude account</title>
+      <link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/connect-plugins-with-claude-account</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How the Claude Code team uses Artifacts</title>
+      <link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Making Claude Science easier to use and share</title>
       <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-science-easier-to-use-and-share</guid>

@@ -6,6 +6,35 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Advancing Claude for Microsoft 365</title>
+      <link>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Let users sign up and connect to your plugin with their Claude account</title>
+      <link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/connect-plugins-with-claude-account</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>How the Claude Code team uses Artifacts</title>
+      <link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Rethinking Claude Code best practices</title>
+      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.</description>
+      <category>claude.dev</category>
+    </item>
+    <item>
       <title>Making Claude Science easier to use and share</title>
       <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-science-easier-to-use-and-share</guid>
@@ -1478,36 +1507,6 @@
       <guid isPermaLink="true">https://developers.openai.com/blog/run-long-horizon-tasks-with-codex</guid>
       <pubDate>Mon, 23 Feb 2026 00:00:00 GMT</pubDate>
       <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Shell + Skills + Compaction: Tips for long-running agents that do real work</title>
-      <link>https://developers.openai.com/blog/skills-shell-tips</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/skills-shell-tips</guid>
-      <pubDate>Wed, 11 Feb 2026 00:00:00 GMT</pubDate>
-      <description>Practical patterns for building with skills, hosted shell, and server-side compaction in the Responses API.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Feedback Loopable</title>
-      <link>https://ampcode.com/notes/feedback-loopable</link>
-      <guid isPermaLink="true">https://ampcode.com/notes/feedback-loopable</guid>
-      <pubDate>Thu, 05 Feb 2026 00:00:00 GMT</pubDate>
-      <description>Build a playground, run experiments, and make it feedback loopable.</description>
-      <category>Amp Notes</category>
-    </item>
-    <item>
-      <title>Building a C compiler with a team of parallel Claudes</title>
-      <link>https://www.anthropic.com/research/building-c-compiler</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/building-c-compiler</guid>
-      <pubDate>Thu, 05 Feb 2026 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Quantifying infrastructure noise in agentic coding evals</title>
-      <link>https://www.anthropic.com/research/infrastructure-noise</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/infrastructure-noise</guid>
-      <pubDate>Thu, 05 Feb 2026 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
     </item>
   </channel>
 </rss>
