@@ -176,6 +176,16 @@
   ],
   "claude-blog": [
     {
+      "title": "Making Claude Science easier to use and share",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "Bringing Salesforce into Claude",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
       "title": "Introducing a model router for Claude Enterprise",
       "url": "https://claude.com/resources/articles/auto-model-router",
       "publishedAt": "2026-12-14T00:00:00.000Z"

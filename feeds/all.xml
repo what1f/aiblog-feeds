@@ -6,6 +6,20 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Making Claude Science easier to use and share</title>
+      <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-science-easier-to-use-and-share</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Bringing Salesforce into Claude</title>
+      <link>https://claude.com/resources/articles/salesforce-in-claude</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-in-claude</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Introducing a model router for Claude Enterprise</title>
       <link>https://claude.com/resources/articles/auto-model-router</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/auto-model-router</guid>
@@ -1494,22 +1508,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/engineering/infrastructure-noise</guid>
       <pubDate>Thu, 05 Feb 2026 00:00:00 GMT</pubDate>
       <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>15 lessons learned building ChatGPT Apps</title>
-      <link>https://developers.openai.com/blog/15-lessons-building-chatgpt-apps</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/15-lessons-building-chatgpt-apps</guid>
-      <pubDate>Wed, 04 Feb 2026 00:00:00 GMT</pubDate>
-      <description>And how we incorporated them into a Codex Skill to help you build ChatGPT Apps 10x faster.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Signals: Toward a Self-Improving Agent</title>
-      <link>https://factory.com/news/factory-signals</link>
-      <guid isPermaLink="true">https://factory.com/news/factory-signals</guid>
-      <pubDate>Fri, 23 Jan 2026 00:00:00 GMT</pubDate>
-      <description>How we built a closed-loop system for recursive self-improvement—where the agent detects its own failures and implements fixes automatically.</description>
-      <category>Factory Droid Research</category>
     </item>
   </channel>
 </rss>

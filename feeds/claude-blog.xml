@@ -6,6 +6,18 @@
     <description>Articles from the Claude blog.</description>
     <language>en</language>
     <item>
+      <title>Making Claude Science easier to use and share</title>
+      <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-science-easier-to-use-and-share</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bringing Salesforce into Claude</title>
+      <link>https://claude.com/resources/articles/salesforce-in-claude</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-in-claude</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Introducing a model router for Claude Enterprise</title>
       <link>https://claude.com/resources/articles/auto-model-router</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/auto-model-router</guid>
