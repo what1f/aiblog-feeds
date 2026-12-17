@@ -176,6 +176,31 @@
   ],
   "claude-blog": [
     {
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "How to evaluate new models: four best practices from six teams",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
       "title": "Advancing Claude for Microsoft 365",
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
       "publishedAt": "2026-12-16T00:00:00.000Z"
