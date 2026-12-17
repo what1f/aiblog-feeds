@@ -351,7 +351,7 @@
       "publishedAt": "2026-11-12T00:00:00.000Z"
     },
     {
-      "title": "J. Crew brings its signature approach to styling to life with Claude",
+      "title": "J.Crew brings its signature approach to styling to life with Claude",
       "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
       "publishedAt": "2026-11-12T00:00:00.000Z"
     },
@@ -459,6 +459,21 @@
       "title": "The full Claude Platform, available on Google Cloud",
       "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
       "publishedAt": "2026-10-22T00:00:00.000Z"
+    },
+    {
+      "title": "Uber's CISO on building an insider threat program for AI",
+      "url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+      "publishedAt": "2026-10-13T00:00:00.000Z"
+    },
+    {
+      "title": "How Block orchestrates Claude Fable across thousands of pull requests",
+      "url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
+      "publishedAt": "2026-10-08T00:00:00.000Z"
+    },
+    {
+      "title": "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases",
+      "url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+      "publishedAt": "2026-10-06T00:00:00.000Z"
     },
     {
       "title": "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK",

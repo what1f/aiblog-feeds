@@ -416,7 +416,7 @@
       <category>Claude Blog</category>
     </item>
     <item>
-      <title>J. Crew brings its signature approach to styling to life with Claude</title>
+      <title>J.Crew brings its signature approach to styling to life with Claude</title>
       <link>https://claude.com/resources/articles/j-crew-style-advisor-with-claude</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/j-crew-style-advisor-with-claude</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
@@ -673,11 +673,25 @@
       <category>OpenAI Developer Blog</category>
     </item>
     <item>
+      <title>Uber&apos;s CISO on building an insider threat program for AI</title>
+      <link>https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
       <title>Redesigning source control at Anthropic</title>
       <link>https://www.anthropic.com/research/redesigning-source-control</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/redesigning-source-control</guid>
       <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
       <category>Anthropic Engineering</category>
+    </item>
+    <item>
+      <title>How Block orchestrates Claude Fable across thousands of pull requests</title>
+      <link>https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
     </item>
     <item>
       <title>Building effective agent automations</title>
@@ -686,6 +700,13 @@
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
       <description>A reference implementation walkthrough with common failure modes</description>
       <category>claude.dev</category>
+    </item>
+    <item>
+      <title>How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases</title>
+      <link>https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
     </item>
     <item>
       <title>Claude Code in the cloud: a field guide to cloud sessions</title>
@@ -1484,29 +1505,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/engineering/eval-awareness-browsecomp</guid>
       <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
       <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Building frontend UIs with Codex and Figma</title>
-      <link>https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma</guid>
-      <pubDate>Thu, 26 Feb 2026 00:00:00 GMT</pubDate>
-      <description>Use Codex and Figma to bring real, running interfaces into Figma, refine them, and bring changes back to Codex.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>Mainframe Magic</title>
-      <link>https://ampcode.com/notes/mainframe-magic</link>
-      <guid isPermaLink="true">https://ampcode.com/notes/mainframe-magic</guid>
-      <pubDate>Tue, 24 Feb 2026 00:00:00 GMT</pubDate>
-      <description>A guide to migrating COBOL code with an agent.</description>
-      <category>Amp Notes</category>
-    </item>
-    <item>
-      <title>Run long horizon tasks with Codex</title>
-      <link>https://developers.openai.com/blog/run-long-horizon-tasks-with-codex</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/run-long-horizon-tasks-with-codex</guid>
-      <pubDate>Mon, 23 Feb 2026 00:00:00 GMT</pubDate>
-      <category>OpenAI Developer Blog</category>
     </item>
   </channel>
 </rss>
