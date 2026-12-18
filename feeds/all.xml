@@ -6,6 +6,35 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
+      <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/morgan-stanley-works-with-claude</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Salesforce’s Meir Amiel on why safeguards belong in architecture</title>
+      <link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Seven security projects for defenders to start now</title>
+      <link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/seven-security-projects-defenders-start-now</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Building an autonomous cyber defense factory for vulnerability remediation</title>
+      <link>https://factory.com/news/cve-remediation-workstream</link>
+      <guid isPermaLink="true">https://factory.com/news/cve-remediation-workstream</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How Factory&apos;s CVE Remediation Workstream investigates, remediates, and verifies vulnerabilities at machine speed.</description>
+      <category>Factory Droid Research</category>
+    </item>
+    <item>
       <title>How T-Mobile uses Claude to reimagine the customer experience</title>
       <link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/how-t-mobile-uses-claude</guid>
@@ -1472,36 +1501,6 @@
       <pubDate>Fri, 10 Apr 2026 00:00:00 GMT</pubDate>
       <description>Learn how the Claude Code team designs, tests, and evolves tools by thinking from the model&apos;s point of view.</description>
       <category>claude.dev</category>
-    </item>
-    <item>
-      <title>Scaling Managed Agents: Decoupling the brain from the hands</title>
-      <link>https://www.anthropic.com/research/managed-agents</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/managed-agents</guid>
-      <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Legacy-Bench: Can AI Agents Maintain the World&apos;s Most Critical Software?</title>
-      <link>https://factory.com/news/legacy-bench</link>
-      <guid isPermaLink="true">https://factory.com/news/legacy-bench</guid>
-      <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A new benchmark designed to measure frontier AI agent capabilities on legacy software engineering tasks spanning COBOL, Fortran, Java 7, and more.</description>
-      <category>Factory Droid Research</category>
-    </item>
-    <item>
-      <title>How Perplexity Brought Voice Search to Millions Using the Realtime API</title>
-      <link>https://developers.openai.com/blog/realtime-perplexity-computer</link>
-      <guid isPermaLink="true">https://developers.openai.com/blog/realtime-perplexity-computer</guid>
-      <pubDate>Wed, 25 Mar 2026 00:00:00 GMT</pubDate>
-      <description>Lessons from how Perplexity Computer&apos;s voice agent was built with the Realtime API.</description>
-      <category>OpenAI Developer Blog</category>
-    </item>
-    <item>
-      <title>How we built Claude Code auto mode: a safer way to skip permissions</title>
-      <link>https://www.anthropic.com/research/claude-code-auto-mode</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/claude-code-auto-mode</guid>
-      <pubDate>Wed, 25 Mar 2026 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
     </item>
   </channel>
 </rss>

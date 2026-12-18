@@ -6,6 +6,13 @@
     <description>Research articles from Factory about coding agents, agent harnesses, and evaluation.</description>
     <language>en</language>
     <item>
+      <title>Building an autonomous cyber defense factory for vulnerability remediation</title>
+      <link>https://factory.com/news/cve-remediation-workstream</link>
+      <guid isPermaLink="true">https://factory.com/news/cve-remediation-workstream</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How Factory&apos;s CVE Remediation Workstream investigates, remediates, and verifies vulnerabilities at machine speed.</description>
+    </item>
+    <item>
       <title>Building the Factory Enterprise Intelligence Index</title>
       <link>https://factory.com/news/factory-enterprise-intelligence-index</link>
       <guid isPermaLink="true">https://factory.com/news/factory-enterprise-intelligence-index</guid>

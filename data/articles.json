@@ -176,6 +176,21 @@
   ],
   "claude-blog": [
     {
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "Seven security projects for defenders to start now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
       "title": "How T-Mobile uses Claude to reimagine the customer experience",
       "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
       "publishedAt": "2026-12-17T00:00:00.000Z"
@@ -1341,6 +1356,12 @@
     }
   ],
   "factory-droid": [
+    {
+      "title": "Building an autonomous cyber defense factory for vulnerability remediation",
+      "url": "https://factory.com/news/cve-remediation-workstream",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "description": "How Factory's CVE Remediation Workstream investigates, remediates, and verifies vulnerabilities at machine speed."
+    },
     {
       "title": "Building the Factory Enterprise Intelligence Index",
       "url": "https://factory.com/news/factory-enterprise-intelligence-index",
