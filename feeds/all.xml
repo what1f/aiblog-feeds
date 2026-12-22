@@ -6,6 +6,29 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>Turn ideas into physical objects with Claude 3D Builds</title>
+      <link>https://claude.com/resources/articles/claude-3d-builds</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-3d-builds</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude Blog</category>
+    </item>
+    <item>
+      <title>Getting the most out of Opus 5.6</title>
+      <link>https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</link>
+      <guid isPermaLink="true">https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.</description>
+      <category>claude.dev</category>
+    </item>
+    <item>
+      <title>Web-based agent collaboration with dots</title>
+      <link>https://developers.openai.com/blog/webmcp-with-dots</link>
+      <guid isPermaLink="true">https://developers.openai.com/blog/webmcp-with-dots</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.</description>
+      <category>OpenAI Developer Blog</category>
+    </item>
+    <item>
       <title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
       <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/morgan-stanley-works-with-claude</guid>
@@ -1478,29 +1501,6 @@
       <pubDate>Wed, 29 Apr 2026 00:00:00 GMT</pubDate>
       <description>We benchmarked 13 models to find the best price-performance tradeoff for AI code review.</description>
       <category>Factory Droid Research</category>
-    </item>
-    <item>
-      <title>An update on recent Claude Code quality reports</title>
-      <link>https://www.anthropic.com/research/april-23-postmortem</link>
-      <guid isPermaLink="true">https://www.anthropic.com/engineering/april-23-postmortem</guid>
-      <pubDate>Thu, 23 Apr 2026 00:00:00 GMT</pubDate>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>How Missions Work</title>
-      <link>https://factory.com/news/missions-architecture</link>
-      <guid isPermaLink="true">https://factory.com/news/missions-architecture</guid>
-      <pubDate>Fri, 10 Apr 2026 07:00:00 GMT</pubDate>
-      <description>The architecture behind Missions: why agent context shapes every design decision, how separation of concerns and test-driven development at two levels produce reliable multi-day autonomous work, and how the system actually runs.</description>
-      <category>Factory Droid Research</category>
-    </item>
-    <item>
-      <title>Seeing like an agent: how we design tools in Claude Code</title>
-      <link>https://claude.dev/blog/seeing-like-an-agent/</link>
-      <guid isPermaLink="true">https://claude.dev/blog/seeing-like-an-agent/</guid>
-      <pubDate>Fri, 10 Apr 2026 00:00:00 GMT</pubDate>
-      <description>Learn how the Claude Code team designs, tests, and evolves tools by thinking from the model&apos;s point of view.</description>
-      <category>claude.dev</category>
     </item>
   </channel>
 </rss>

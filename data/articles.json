@@ -176,6 +176,11 @@
   ],
   "claude-blog": [
     {
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
       "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
       "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
       "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -653,6 +658,12 @@
   ],
   "claude-dev": [
     {
+      "title": "Getting the most out of Opus 5.6",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "description": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check."
+    },
+    {
       "title": "Rethinking Claude Code best practices",
       "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
       "publishedAt": "2026-12-16T00:00:00.000Z",
@@ -798,6 +809,12 @@
     }
   ],
   "openai-developers": [
+    {
+      "title": "Web-based agent collaboration with dots",
+      "url": "https://developers.openai.com/blog/webmcp-with-dots",
+      "description": "Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
     {
       "title": "Building a photorealistic browser game with GPT-6.3 Astra",
       "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
