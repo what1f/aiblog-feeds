@@ -40,6 +40,18 @@ test("failed sources retain history while successful sources publish", async () 
       if (address === "https://ampcode.com/notes.rss") return new Response(rss("Amp notes article", "https://ampcode.com/notes/article"));
       if (address === "https://factory.com/news?category=research") return new Response('<li><a href="/news/harness"></a><span>01 NOV 2026 · Research</span></li>');
       if (address === "https://factory.com/news/rss") return new Response(rss("Factory research article", "https://factory.com/news/harness"));
+      if (address === "https://api.fxtwitter.com/2/profile/id:35432643/articles") {
+        return new Response(JSON.stringify({
+          code: 200,
+          results: [{
+            id: "2133821323004760171",
+            created_timestamp: 1797577622,
+            author: { screen_name: "addyosmani" },
+            article: { title: "Testing for coding agents", preview_text: "Give agents a way to verify." },
+          }],
+          cursor: { bottom: null },
+        }));
+      }
       return new Response("<html></html>");
     };
     process.chdir(directory);
@@ -55,6 +67,9 @@ test("failed sources retain history while successful sources publish", async () 
       assert.match(combined, new RegExp(title));
       assert.match(await readFile(join(directory, `feeds/${id}.xml`), "utf8"), new RegExp(title));
     }
+    assert.equal(data["x-addyosmani"].length, 1);
+    assert.match(await readFile(join(directory, "feeds/x-addyosmani.xml"), "utf8"), /Testing for coding agents/);
+    assert.doesNotMatch(combined, /Testing for coding agents/);
   } finally {
     globalThis.fetch = originalFetch;
     process.chdir(cwd);

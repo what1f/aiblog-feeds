@@ -1484,5 +1484,169 @@
       "url": "https://factory.com/news/code-droid-technical-report",
       "publishedAt": "2024-06-18T00:00:00.000Z"
     }
+  ],
+  "x-addyosmani": [
+    {
+      "title": "Getting the most out of Opus 5.6",
+      "url": "https://x.com/addyosmani/status/2135271682311168394",
+      "publishedAt": "2026-12-22T07:10:15.000Z",
+      "description": "We just launched Opus 5.6! It's our newest Opus model, and after using Opus 5.5, I've noticed the difference pretty quickly. It can read drawings and screenshots more reliably, it's much better at"
+    },
+    {
+      "title": "Testing for coding agents",
+      "url": "https://x.com/addyosmani/status/2133821323004760171",
+      "publishedAt": "2026-12-18T07:07:02.000Z",
+      "description": "The most effective thing you can do to improve agent performance is to give it a way to check its work. This lets it self-correct. The more automated validation you can run, the more you can give to"
+    },
+    {
+      "title": "How I use Claude Code to build apps",
+      "url": "https://x.com/addyosmani/status/2132737146096353512",
+      "publishedAt": "2026-12-15T07:18:54.000Z",
+      "description": "TL;DR: Be ambitious. Pick the task you think is too big for Claude and ask for all of it. Then give Claude a way to verify its own work, like letting it run the app and try it. When Claude gets stuck,"
+    },
+    {
+      "title": "Good writing, with or without an agent",
+      "url": "https://x.com/addyosmani/status/2130198795678015606",
+      "publishedAt": "2026-12-08T07:12:24.000Z",
+      "description": "Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don't have these, no amount of polish from agents will save it. Writing is"
+    },
+    {
+      "title": "Your Ambition is your Agent's Bottleneck.",
+      "url": "https://x.com/addyosmani/status/2128026328871952420",
+      "publishedAt": "2026-12-02T07:19:48.000Z",
+      "description": "The 10-100x more ambitious version of your goals may be more achievable with today's models than you think. You may be holding yourself back. That's because you need to overcome not just your own but"
+    },
+    {
+      "title": "A practical guide to shipping with Claude Code",
+      "url": "https://x.com/addyosmani/status/2125492213903978917",
+      "publishedAt": "2026-11-25T07:30:08.000Z",
+      "description": "We just launched Claude Ship which can review your pull requests, work on fixes and approve the ones your team's policy allows. You may have a custom skill or workflow for these steps, but we wanted"
+    },
+    {
+      "title": "How the Claude Code team thinks about verification",
+      "url": "https://x.com/addyosmani/status/2122590683055993308",
+      "publishedAt": "2026-11-17T07:20:29.000Z",
+      "description": "On the Claude Code team, the vast majority of our code (~90%) is written and reviewed by Claude. At this scale, how we equip our agents to verify their work with evidence becomes extremely important."
+    },
+    {
+      "title": "Your coding agents made you a manager",
+      "url": "https://x.com/addyosmani/status/2119332146485891501",
+      "publishedAt": "2026-11-08T07:32:13.000Z",
+      "description": "The skills for managing agents are pretty much the skills for managing a team, and you don't need to be a manager to learn them. If you're spending all day with a coding agent, you are managing."
+    },
+    {
+      "title": "Critical thinking when agents do the work",
+      "url": "https://x.com/addyosmani/status/2117512471930167377",
+      "publishedAt": "2026-11-03T07:01:29.000Z",
+      "description": "Back in the day, critical thinking was taught as approaching new info with humble curiosity and a healthy dose of skepticism - take in different views, form your own opinion. Still true, but"
+    },
+    {
+      "title": "You're probably overprompting Claude",
+      "url": "https://x.com/addyosmani/status/2115688494865465370",
+      "publishedAt": "2026-10-29T06:13:39.000Z",
+      "description": "Newer models require less prompting than most of us still do. For Opus 5.5, try giving Claude a single prompt with a clear goal of what you want to do and how Claude should verify it has achieved it,"
+    },
+    {
+      "title": "Getting started with Claude Code Mods",
+      "url": "https://x.com/addyosmani/status/2115326629488824753",
+      "publishedAt": "2026-10-28T06:15:43.000Z",
+      "description": "Mods were released in Claude Code a few weeks ago, and I'm sharing this guide to make it easier to get started with them. Mods are small JavaScript or TypeScript files that you run within your Claude"
+    },
+    {
+      "title": "How the Claude Code team does code review",
+      "url": "https://x.com/addyosmani/status/2114604912520921136",
+      "publishedAt": "2026-10-26T06:27:53.000Z",
+      "description": "We previously mentioned that Claude writes about 90 percent of the code for Claude Code. So how do we do code review at this scale? Who reads code anyway? What happens if code goes wrong? This post"
+    },
+    {
+      "title": "Do you need a software factory?",
+      "url": "https://x.com/addyosmani/status/2092865809299476767",
+      "publishedAt": "2026-08-27T06:44:27.000Z",
+      "description": "A software factory is a repeatable loop around software work. If you're building a software factory, code good enough to ship still needs human taste and ownership. We'll discuss this including"
+    },
+    {
+      "title": "Agentic Code Quality",
+      "url": "https://x.com/addyosmani/status/2087427868343373919",
+      "publishedAt": "2026-08-12T06:36:01.000Z",
+      "description": "For much of human history, we've evaluated code quality via code review: someone reads what you wrote and makes sure it's clean, thoughtful, fast, understandable, and tests well. For agents, that"
+    },
+    {
+      "title": "Taste, Judgment and AI",
+      "url": "https://x.com/addyosmani/status/2084354578196443351",
+      "publishedAt": "2026-08-03T19:03:51.000Z",
+      "description": "Taste is recognizing quality and greatness in the absence of all the evidence. Judgment is committing to it in the presence of some risk. It’s the ultimate foundation of great work. When you look at a"
+    },
+    {
+      "title": "Software Factories, Light and Dark",
+      "url": "https://x.com/addyosmani/status/2079442194449232227",
+      "publishedAt": "2026-07-21T05:43:47.000Z",
+      "description": "A software factory is harnessed loops at scale. You can run the loop with humans in it (light factory): trading judgment and concentration against speed and breakage. Or you can ignore the humans"
+    },
+    {
+      "title": "Earning Judgment",
+      "url": "https://x.com/addyosmani/status/2077600055159357548",
+      "publishedAt": "2026-07-16T03:43:47.000Z",
+      "description": "Taste used to be a byproduct of the reps. Agents took the reps. So if you're junior you now have to go get the taste (and judgment) on purpose. As I was building my career, I learned to think about"
+    },
+    {
+      "title": "Own the Outer Loop",
+      "url": "https://x.com/addyosmani/status/2074927530482835916",
+      "publishedAt": "2026-07-08T18:44:08.000Z",
+      "description": "In the past year, the conversation around agentic engineering has moved to harnesses and loops, fleets and software factories. My 2c is engineers need to own the outer loop - the accountability for"
+    },
+    {
+      "title": "Agentic Autonomy Levels",
+      "url": "https://x.com/addyosmani/status/2072885435312042327",
+      "publishedAt": "2026-07-03T03:29:34.000Z",
+      "description": "In most conversations about agentic engineering, the action has changed from prompting to operating. Here's a frontier looking into the fog: software factories, goals, loops, background sessions,"
+    },
+    {
+      "title": "How modern browsers work",
+      "url": "https://x.com/addyosmani/status/2068394292796871019",
+      "publishedAt": "2026-06-20T18:03:22.000Z",
+      "description": "Web developers often treat the browser as a black box that magically transforms HTML, CSS, and JavaScript into interactive web applications. In truth, a modern web browser like Chrome (Chromium),"
+    },
+    {
+      "title": "Agentic Code Review",
+      "url": "https://x.com/addyosmani/status/2066595308629594363",
+      "publishedAt": "2026-06-15T18:54:51.000Z",
+      "description": "Coding agents are extraordinarily good now and getting better fast. The interesting consequence is that the hard part of engineering moved from writing code to deciding whether to trust it, which"
+    },
+    {
+      "title": "Loop Engineering.",
+      "url": "https://x.com/addyosmani/status/2064127981161959567",
+      "publishedAt": "2026-06-08T23:30:35.000Z",
+      "description": "Loop engineering is replacing yourself as the person who prompts the agent. You design the system that does it instead. A loop here can be thought of a recursive goal where you define a purpose and"
+    },
+    {
+      "title": "The Orchestration Tax",
+      "url": "https://x.com/addyosmani/status/2059844244907696186",
+      "publishedAt": "2026-05-28T03:48:32.000Z",
+      "description": "Starting more AI agents is easy now. However, more agents running doesn’t mean there's more of you available - your cognitive bandwidth doesn’t parallelize. All the judgement to actually steer them"
+    },
+    {
+      "title": "Don't Outsource the Learning",
+      "url": "https://x.com/addyosmani/status/2056078124346228860",
+      "publishedAt": "2026-05-17T18:23:19.000Z",
+      "description": "Right now, it's too easy to let AI write the code while you skip the learning. The bug gets fixed but your mental model doesn't move. It might get worse over time. We are silently trading future"
+    },
+    {
+      "title": "Agent Harness Engineering",
+      "url": "https://x.com/addyosmani/status/2053231239721885918",
+      "publishedAt": "2026-05-09T21:50:49.000Z",
+      "description": "A coding agent is the model plus everything built around it. Harness engineering treats that scaffolding as a living artifact, tightening it every time the agent makes a mistake. Simply put: whenever"
+    },
+    {
+      "title": "Cognitive Surrender",
+      "url": "https://x.com/addyosmani/status/2052124873208799378",
+      "publishedAt": "2026-05-06T20:34:31.000Z",
+      "description": "Cognitive offloading is delegating to the AI and still owning the answer. Cognitive surrender is when the AI's output quietly becomes \"your\" output and there is nothing you feel is left to check. For"
+    },
+    {
+      "title": "Is the IDE dead?",
+      "url": "https://x.com/addyosmani/status/2035444544125456785",
+      "publishedAt": "2026-03-21T19:52:50.000Z",
+      "description": "The center of developer work is moving. Not disappearing - moving. Away from continuous, line-by-line editing inside a single window, and toward supervising agents that can plan, rewrite files, run"
+    }
   ]
 }

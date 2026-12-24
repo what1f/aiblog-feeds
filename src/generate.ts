@@ -40,9 +40,12 @@ async function main(): Promise<void> {
   for (const source of sources) {
     feeds.set(`${source.id}.xml`, renderRss(source, next[source.id]));
   }
-  const combined = sources.flatMap((source) => next[source.id].map((article) => ({
-    ...article, sourceTitle: source.title,
-  }))).sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "") || a.url.localeCompare(b.url));
+  const combined = sources
+    .filter((source) => source.includeInAll !== false)
+    .flatMap((source) => next[source.id].map((article) => ({
+      ...article, sourceTitle: source.title,
+    })))
+    .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "") || a.url.localeCompare(b.url));
   feeds.set("all.xml", renderRss({
     title: "AI Blog Feeds",
     url: "https://github.com/what1f/aiblog-feeds",

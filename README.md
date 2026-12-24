@@ -14,7 +14,9 @@ RSS feeds for AI engineering and developer blogs. GitHub Actions refreshes them 
 | Factory Droid Research | [Factory Research](https://factory.com/news?category=research) | [factory-droid.xml](https://what1f.github.io/aiblog-feeds/feeds/factory-droid.xml) |
 | All sources | — | [all.xml](https://what1f.github.io/aiblog-feeds/feeds/all.xml) |
 
-Cursor includes only English Cursor-hosted posts from the official Research topic, not product/company updates or external cross-posts. Cloudflare uses its official Agents tag RSS, excluding localized aliases. Amp uses its official Notes RSS, separate from product news. Factory uses official RSS metadata for articles marked Research on its news index. All sources appear in `all.xml`.
+Cursor includes only English Cursor-hosted posts from the official Research topic, not product/company updates or external cross-posts. Cloudflare uses its official Agents tag RSS, excluding localized aliases. Amp uses its official Notes RSS, separate from product news. Factory uses official RSS metadata for articles marked Research on its news index. All sources in the table above appear in `all.xml`.
+
+Standalone X Articles feeds for individual X authors (excluded from `all.xml`) are listed in [docs/x-feeds.md](docs/x-feeds.md).
 
 ## Add a source
 

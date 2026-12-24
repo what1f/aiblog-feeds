@@ -11,5 +11,6 @@ export interface Source {
   title: string;
   url: string;
   description: string;
+  includeInAll?: boolean;
   discover(previous: Article[]): Promise<Article[]>;
 }

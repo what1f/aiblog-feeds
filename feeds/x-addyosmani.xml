@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Addy Osmani (X Articles)</title>
+    <link>https://x.com/addyosmani/articles</link>
+    <description>X Articles published by Addy Osmani (@addyosmani).</description>
+    <language>en</language>
+    <item>
+      <title>Getting the most out of Opus 5.6</title>
+      <link>https://x.com/addyosmani/status/2135271682311168394</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2135271682311168394</guid>
+      <pubDate>Tue, 22 Dec 2026 07:10:15 GMT</pubDate>
+      <description>We just launched Opus 5.6! It&apos;s our newest Opus model, and after using Opus 5.5, I&apos;ve noticed the difference pretty quickly. It can read drawings and screenshots more reliably, it&apos;s much better at</description>
+    </item>
+    <item>
+      <title>Testing for coding agents</title>
+      <link>https://x.com/addyosmani/status/2133821323004760171</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2133821323004760171</guid>
+      <pubDate>Fri, 18 Dec 2026 07:07:02 GMT</pubDate>
+      <description>The most effective thing you can do to improve agent performance is to give it a way to check its work. This lets it self-correct. The more automated validation you can run, the more you can give to</description>
+    </item>
+    <item>
+      <title>How I use Claude Code to build apps</title>
+      <link>https://x.com/addyosmani/status/2132737146096353512</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2132737146096353512</guid>
+      <pubDate>Tue, 15 Dec 2026 07:18:54 GMT</pubDate>
+      <description>TL;DR: Be ambitious. Pick the task you think is too big for Claude and ask for all of it. Then give Claude a way to verify its own work, like letting it run the app and try it. When Claude gets stuck,</description>
+    </item>
+    <item>
+      <title>Good writing, with or without an agent</title>
+      <link>https://x.com/addyosmani/status/2130198795678015606</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2130198795678015606</guid>
+      <pubDate>Tue, 08 Dec 2026 07:12:24 GMT</pubDate>
+      <description>Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don&apos;t have these, no amount of polish from agents will save it. Writing is</description>
+    </item>
+    <item>
+      <title>Your Ambition is your Agent&apos;s Bottleneck.</title>
+      <link>https://x.com/addyosmani/status/2128026328871952420</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2128026328871952420</guid>
+      <pubDate>Wed, 02 Dec 2026 07:19:48 GMT</pubDate>
+      <description>The 10-100x more ambitious version of your goals may be more achievable with today&apos;s models than you think. You may be holding yourself back. That&apos;s because you need to overcome not just your own but</description>
+    </item>
+    <item>
+      <title>A practical guide to shipping with Claude Code</title>
+      <link>https://x.com/addyosmani/status/2125492213903978917</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2125492213903978917</guid>
+      <pubDate>Wed, 25 Nov 2026 07:30:08 GMT</pubDate>
+      <description>We just launched Claude Ship which can review your pull requests, work on fixes and approve the ones your team&apos;s policy allows. You may have a custom skill or workflow for these steps, but we wanted</description>
+    </item>
+    <item>
+      <title>How the Claude Code team thinks about verification</title>
+      <link>https://x.com/addyosmani/status/2122590683055993308</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2122590683055993308</guid>
+      <pubDate>Tue, 17 Nov 2026 07:20:29 GMT</pubDate>
+      <description>On the Claude Code team, the vast majority of our code (~90%) is written and reviewed by Claude. At this scale, how we equip our agents to verify their work with evidence becomes extremely important.</description>
+    </item>
+    <item>
+      <title>Your coding agents made you a manager</title>
+      <link>https://x.com/addyosmani/status/2119332146485891501</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2119332146485891501</guid>
+      <pubDate>Sun, 08 Nov 2026 07:32:13 GMT</pubDate>
+      <description>The skills for managing agents are pretty much the skills for managing a team, and you don&apos;t need to be a manager to learn them. If you&apos;re spending all day with a coding agent, you are managing.</description>
+    </item>
+    <item>
+      <title>Critical thinking when agents do the work</title>
+      <link>https://x.com/addyosmani/status/2117512471930167377</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2117512471930167377</guid>
+      <pubDate>Tue, 03 Nov 2026 07:01:29 GMT</pubDate>
+      <description>Back in the day, critical thinking was taught as approaching new info with humble curiosity and a healthy dose of skepticism - take in different views, form your own opinion. Still true, but</description>
+    </item>
+    <item>
+      <title>You&apos;re probably overprompting Claude</title>
+      <link>https://x.com/addyosmani/status/2115688494865465370</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2115688494865465370</guid>
+      <pubDate>Thu, 29 Oct 2026 06:13:39 GMT</pubDate>
+      <description>Newer models require less prompting than most of us still do. For Opus 5.5, try giving Claude a single prompt with a clear goal of what you want to do and how Claude should verify it has achieved it,</description>
+    </item>
+    <item>
+      <title>Getting started with Claude Code Mods</title>
+      <link>https://x.com/addyosmani/status/2115326629488824753</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2115326629488824753</guid>
+      <pubDate>Wed, 28 Oct 2026 06:15:43 GMT</pubDate>
+      <description>Mods were released in Claude Code a few weeks ago, and I&apos;m sharing this guide to make it easier to get started with them. Mods are small JavaScript or TypeScript files that you run within your Claude</description>
+    </item>
+    <item>
+      <title>How the Claude Code team does code review</title>
+      <link>https://x.com/addyosmani/status/2114604912520921136</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2114604912520921136</guid>
+      <pubDate>Mon, 26 Oct 2026 06:27:53 GMT</pubDate>
+      <description>We previously mentioned that Claude writes about 90 percent of the code for Claude Code. So how do we do code review at this scale? Who reads code anyway? What happens if code goes wrong? This post</description>
+    </item>
+    <item>
+      <title>Do you need a software factory?</title>
+      <link>https://x.com/addyosmani/status/2092865809299476767</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2092865809299476767</guid>
+      <pubDate>Thu, 27 Aug 2026 06:44:27 GMT</pubDate>
+      <description>A software factory is a repeatable loop around software work. If you&apos;re building a software factory, code good enough to ship still needs human taste and ownership. We&apos;ll discuss this including</description>
+    </item>
+    <item>
+      <title>Agentic Code Quality</title>
+      <link>https://x.com/addyosmani/status/2087427868343373919</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2087427868343373919</guid>
+      <pubDate>Wed, 12 Aug 2026 06:36:01 GMT</pubDate>
+      <description>For much of human history, we&apos;ve evaluated code quality via code review: someone reads what you wrote and makes sure it&apos;s clean, thoughtful, fast, understandable, and tests well. For agents, that</description>
+    </item>
+    <item>
+      <title>Taste, Judgment and AI</title>
+      <link>https://x.com/addyosmani/status/2084354578196443351</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2084354578196443351</guid>
+      <pubDate>Mon, 03 Aug 2026 19:03:51 GMT</pubDate>
+      <description>Taste is recognizing quality and greatness in the absence of all the evidence. Judgment is committing to it in the presence of some risk. It’s the ultimate foundation of great work. When you look at a</description>
+    </item>
+    <item>
+      <title>Software Factories, Light and Dark</title>
+      <link>https://x.com/addyosmani/status/2079442194449232227</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2079442194449232227</guid>
+      <pubDate>Tue, 21 Jul 2026 05:43:47 GMT</pubDate>
+      <description>A software factory is harnessed loops at scale. You can run the loop with humans in it (light factory): trading judgment and concentration against speed and breakage. Or you can ignore the humans</description>
+    </item>
+    <item>
+      <title>Earning Judgment</title>
+      <link>https://x.com/addyosmani/status/2077600055159357548</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2077600055159357548</guid>
+      <pubDate>Thu, 16 Jul 2026 03:43:47 GMT</pubDate>
+      <description>Taste used to be a byproduct of the reps. Agents took the reps. So if you&apos;re junior you now have to go get the taste (and judgment) on purpose. As I was building my career, I learned to think about</description>
+    </item>
+    <item>
+      <title>Own the Outer Loop</title>
+      <link>https://x.com/addyosmani/status/2074927530482835916</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2074927530482835916</guid>
+      <pubDate>Wed, 08 Jul 2026 18:44:08 GMT</pubDate>
+      <description>In the past year, the conversation around agentic engineering has moved to harnesses and loops, fleets and software factories. My 2c is engineers need to own the outer loop - the accountability for</description>
+    </item>
+    <item>
+      <title>Agentic Autonomy Levels</title>
+      <link>https://x.com/addyosmani/status/2072885435312042327</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2072885435312042327</guid>
+      <pubDate>Fri, 03 Jul 2026 03:29:34 GMT</pubDate>
+      <description>In most conversations about agentic engineering, the action has changed from prompting to operating. Here&apos;s a frontier looking into the fog: software factories, goals, loops, background sessions,</description>
+    </item>
+    <item>
+      <title>How modern browsers work</title>
+      <link>https://x.com/addyosmani/status/2068394292796871019</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2068394292796871019</guid>
+      <pubDate>Sat, 20 Jun 2026 18:03:22 GMT</pubDate>
+      <description>Web developers often treat the browser as a black box that magically transforms HTML, CSS, and JavaScript into interactive web applications. In truth, a modern web browser like Chrome (Chromium),</description>
+    </item>
+    <item>
+      <title>Agentic Code Review</title>
+      <link>https://x.com/addyosmani/status/2066595308629594363</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2066595308629594363</guid>
+      <pubDate>Mon, 15 Jun 2026 18:54:51 GMT</pubDate>
+      <description>Coding agents are extraordinarily good now and getting better fast. The interesting consequence is that the hard part of engineering moved from writing code to deciding whether to trust it, which</description>
+    </item>
+    <item>
+      <title>Loop Engineering.</title>
+      <link>https://x.com/addyosmani/status/2064127981161959567</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2064127981161959567</guid>
+      <pubDate>Mon, 08 Jun 2026 23:30:35 GMT</pubDate>
+      <description>Loop engineering is replacing yourself as the person who prompts the agent. You design the system that does it instead. A loop here can be thought of a recursive goal where you define a purpose and</description>
+    </item>
+    <item>
+      <title>The Orchestration Tax</title>
+      <link>https://x.com/addyosmani/status/2059844244907696186</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2059844244907696186</guid>
+      <pubDate>Thu, 28 May 2026 03:48:32 GMT</pubDate>
+      <description>Starting more AI agents is easy now. However, more agents running doesn’t mean there&apos;s more of you available - your cognitive bandwidth doesn’t parallelize. All the judgement to actually steer them</description>
+    </item>
+    <item>
+      <title>Don&apos;t Outsource the Learning</title>
+      <link>https://x.com/addyosmani/status/2056078124346228860</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2056078124346228860</guid>
+      <pubDate>Sun, 17 May 2026 18:23:19 GMT</pubDate>
+      <description>Right now, it&apos;s too easy to let AI write the code while you skip the learning. The bug gets fixed but your mental model doesn&apos;t move. It might get worse over time. We are silently trading future</description>
+    </item>
+    <item>
+      <title>Agent Harness Engineering</title>
+      <link>https://x.com/addyosmani/status/2053231239721885918</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2053231239721885918</guid>
+      <pubDate>Sat, 09 May 2026 21:50:49 GMT</pubDate>
+      <description>A coding agent is the model plus everything built around it. Harness engineering treats that scaffolding as a living artifact, tightening it every time the agent makes a mistake. Simply put: whenever</description>
+    </item>
+    <item>
+      <title>Cognitive Surrender</title>
+      <link>https://x.com/addyosmani/status/2052124873208799378</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2052124873208799378</guid>
+      <pubDate>Wed, 06 May 2026 20:34:31 GMT</pubDate>
+      <description>Cognitive offloading is delegating to the AI and still owning the answer. Cognitive surrender is when the AI&apos;s output quietly becomes &quot;your&quot; output and there is nothing you feel is left to check. For</description>
+    </item>
+    <item>
+      <title>Is the IDE dead?</title>
+      <link>https://x.com/addyosmani/status/2035444544125456785</link>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2035444544125456785</guid>
+      <pubDate>Sat, 21 Mar 2026 19:52:50 GMT</pubDate>
+      <description>The center of developer work is moving. Not disappearing - moving. Away from continuous, line-by-line editing inside a single window, and toward supervising agents that can plan, rewrite files, run</description>
+    </item>
+  </channel>
+</rss>
