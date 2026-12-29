@@ -6,6 +6,14 @@
     <description>AI developer and engineering articles from selected blogs.</description>
     <language>en</language>
     <item>
+      <title>How to make your 3D worlds sound better</title>
+      <link>https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better</link>
+      <guid isPermaLink="true">https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Create immersive soundscapes with ChatGPT and Codex.</description>
+      <category>OpenAI Developer Blog</category>
+    </item>
+    <item>
       <title>Turn ideas into physical objects with Claude 3D Builds</title>
       <link>https://claude.com/resources/articles/claude-3d-builds</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-3d-builds</guid>
@@ -1493,14 +1501,6 @@
       <pubDate>Thu, 30 Apr 2026 00:00:00 GMT</pubDate>
       <description>Best practices for optimizing prompt caching in Claude Code, including how to most effectively structure your prompt, use tools, and layer on compaction.</description>
       <category>claude.dev</category>
-    </item>
-    <item>
-      <title>Which Model Reviews Code Best?</title>
-      <link>https://factory.com/news/code-review-benchmark</link>
-      <guid isPermaLink="true">https://factory.com/news/code-review-benchmark</guid>
-      <pubDate>Wed, 29 Apr 2026 00:00:00 GMT</pubDate>
-      <description>We benchmarked 13 models to find the best price-performance tradeoff for AI code review.</description>
-      <category>Factory Droid Research</category>
     </item>
   </channel>
 </rss>

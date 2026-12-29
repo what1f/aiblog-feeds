@@ -810,6 +810,12 @@
   ],
   "openai-developers": [
     {
+      "title": "How to make your 3D worlds sound better",
+      "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+      "description": "Create immersive soundscapes with ChatGPT and Codex.",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
       "title": "Web-based agent collaboration with dots",
       "url": "https://developers.openai.com/blog/webmcp-with-dots",
       "description": "Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.",
